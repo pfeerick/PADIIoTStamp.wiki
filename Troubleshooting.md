@@ -34,9 +34,9 @@ the selected serial port at file "embedded:startup.tcl", line 21
 does not exist or your board is not connected
 ```
 
-You are probably running a version of OpenOCD that is not compatible. I have found the following versions to work or not work: 
+You are probably running a version of OpenOCD that is not compatible. I have found the following versions to work or not work:
 
-**Working: **
+**Working:**
 * OpenOCD 0.10.0 [2017-08-21]
 * OpenOCD 0.10.0 [2017-06-09]
 * OpenOCD 0.9.0+ [2016-09-01]
